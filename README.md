@@ -1,0 +1,1 @@
+Libreria para trabajar con puente H L298, modificando la velocidad y direccion del movimiento.

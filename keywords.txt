@@ -1,0 +1,6 @@
+L298Motor   KEYWORD1
+begin   KEYWORD2
+setspeed    KEYWORD2
+brake   KEYWORD2
+coast   KEYWORD2
+speed   KEYWORD2
